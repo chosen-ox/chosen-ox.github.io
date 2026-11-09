@@ -39,7 +39,7 @@ heterogeneous CPU-GPU execution, and distributed speculative inference.
 ## Selected research
 
 [Research projects]({{ '/projects/' | relative_url }}) include long-horizon
-autonomous research infrastructure, DScout, agentic KV cache management,
+autonomous research infrastructure, DScout, Penelope KV cache eviction,
 dLLM-Serve, APEX, and SLED.
 
 ## Publications and manuscripts

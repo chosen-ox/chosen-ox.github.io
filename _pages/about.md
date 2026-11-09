@@ -35,13 +35,13 @@ I am seeking research internships for Summer 2027 in these areas.
   candidate evaluation, experiment lineage, and recovery from execution failures.
 - Efficient LLM inference: diffusion-based speculative decoding, memory-aware
   serving, and heterogeneous execution.
-- Agentic LLM serving: high-level research on KV cache management for
-  long-context, multi-turn workloads.
+- Agentic LLM serving: [Penelope](https://arxiv.org/abs/2611.00391), KV cache
+  eviction and recomputation for long-context, multi-turn workloads.
 
 [Selected research projects]({{ '/projects/' | relative_url }})
 
 ## Selected publications and manuscripts
 
-{% include research-publications.html limit=3 %}
+{% include research-publications.html limit=4 %}
 
 [All selected publications]({{ '/publications/' | relative_url }})

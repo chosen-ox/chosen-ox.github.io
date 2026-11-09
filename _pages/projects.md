@@ -28,13 +28,16 @@ improve speculative decoding efficiency.
 
 [Paper](https://arxiv.org/abs/2610.23935)
 
-## Efficient KV Cache Management for Agentic LLM Serving
+## Penelope: KV Cache Eviction for Agentic LLM Serving
 
 <p class="research-meta">Spring-Summer 2026</p>
 
-Research on memory pressure and serving efficiency in long-context, multi-turn
-LLM workloads. Implemented and evaluated serving optimizations in SGLang,
-studying their impact on latency and throughput across agent workloads.
+KV cache eviction for multi-turn agents that preserves shared prefixes and
+cached suffixes, recomputing only missing history segments. Co-designed eviction,
+KV recomputation, and unified GPU-CPU cache management in SGLang, with evaluation
+on real agent traces.
+
+[Paper: Rethinking KV Cache Eviction for Agentic LLM Serving](https://arxiv.org/abs/2611.00391)
 
 ## dLLM-Serve: Memory-Efficient Diffusion LLM Serving
 
