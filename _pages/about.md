@@ -13,8 +13,8 @@ redirect_from:
 
 I am a Computer Science Ph.D. student at [Virginia Tech](https://www.vt.edu/),
 advised by [Dimitrios S. Nikolopoulos](https://dsniko.github.io/), with expected
-graduation in May 2028. I am currently a Research Scientist Intern at ByteDance
-in San Jose, working on efficient LLM inference.
+graduation in May 2028. I am currently a Research Scientist Intern on ByteDance's
+Seed - Model-as-a-Service (MaaS) Team in San Jose, working on efficient LLM inference.
 
 My research connects model algorithms with the systems that make them useful:
 diffusion-drafted speculative decoding, memory-efficient LLM serving,

@@ -25,9 +25,9 @@ B.Eng. in Electrical and Computer Engineering, September 2020-June 2024.
 
 ## Experience
 
-### ByteDance
+### ByteDance - Seed
 
-Research Scientist Intern, ML Systems. San Jose, CA. May 2026-present.
+Research Scientist Intern, Model-as-a-Service (MaaS) Team. San Jose, CA. May 2026-present.
 Research on efficient LLM inference, including diffusion-based speculative
 decoding and training-inference co-design.
 
