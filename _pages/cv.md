@@ -10,7 +10,7 @@ redirect_from:
 
 [Download CV (PDF)]({{ '/files/Jiakun_Fan_CV.pdf' | relative_url }})
 
-Research focus: MLSys, efficient LLM inference, and RSI infrastructure.
+Research focus: speculative decoding, efficient LLM inference, and RSI infrastructure.
 
 ## Education
 
@@ -28,19 +28,20 @@ B.Eng. in Electrical and Computer Engineering, September 2020-June 2024.
 ### ByteDance - Seed
 
 Research Scientist Intern, Model-as-a-Service (MaaS) Team. San Jose, CA. May 2026-present.
-Research on efficient LLM inference, including diffusion-based speculative
-decoding and training-inference co-design.
+Research on speculative-decoding training and inference.
 
 ### Virginia Tech
 
-Former Graduate Research Assistant. Research on memory-efficient LLM serving,
-heterogeneous CPU-GPU execution, and distributed speculative inference.
+Ph.D. Researcher. Research on LLM serving, CPU-GPU execution, and coding-agent
+sandbox infrastructure.
 
 ## Selected research
 
-[Research projects]({{ '/projects/' | relative_url }}) include long-horizon
-autonomous research infrastructure, DScout, Penelope KV cache eviction,
-dLLM-Serve, APEX, and SLED.
+Selected work covers speculative-decoding training and inference, agentic LLM
+serving, RSI and sandbox infrastructure, and diffusion LLM serving runtimes.
+See the [CV PDF]({{ '/files/Jiakun_Fan_CV.pdf' | relative_url }}) for current
+project descriptions and the [research projects]({{ '/projects/' | relative_url }})
+page for additional work.
 
 ## Publications and manuscripts
 
